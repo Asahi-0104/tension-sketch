@@ -1,0 +1,77 @@
+{
+  "id": "house_loop_v3",
+  "name": "house_loop_v3",
+  "bars": 16,
+  "bpm": 124,
+  "key": {
+    "tonic": "A",
+    "mode": "minor"
+  },
+  "chords": ["Am", "F", "C", "G"],
+  "durationSec": 30.97,
+  "layers": [
+    {
+      "id": "hihats",
+      "name": "Hi-hats",
+      "values": [12, 14, 16, 18, 20, 22, 25, 27, 29, 31, 34, 36, 36, 36, 36, 36]
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "values": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "values": [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    },
+    {
+      "id": "chords",
+      "name": "Chords",
+      "values": [13, 17, 15, 19, 13, 17, 15, 19, 13, 17, 15, 19, 13, 17, 15, 19]
+    }
+  ],
+  "moves": [
+    {
+      "id": "chord",
+      "layer": "chords",
+      "bars": [16, 16],
+      "after": [13, 17, 15, 19, 13, 17, 15, 19, 13, 17, 15, 19, 13, 17, 15, 25],
+      "from": "G",
+      "to": "E"
+    },
+    {
+      "id": "bass",
+      "layer": "bass",
+      "bars": [13, 16],
+      "after": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 15, 16, 17, 18],
+      "note": "E"
+    },
+    {
+      "id": "sweep",
+      "layer": "fx",
+      "bars": [13, 16],
+      "after": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 5, 7]
+    }
+  ],
+  "generated": {
+    "by": "tools/audio/tension.py",
+    "constants": {
+      "loudnessFloorDb": -38.0,
+      "loudnessCeilingDb": -6.0,
+      "brightnessLowHz": 200.0,
+      "brightnessHighHz": 12800.0,
+      "fullBarOnsets": 16,
+      "weightLoudness": 0.4,
+      "weightBrightness": 0.17,
+      "weightDensity": 0.43,
+      "scale": 53.0,
+      "silenceDb": -80.0,
+      "onsetWindowSamples": 2048,
+      "onsetHopSamples": 256,
+      "onsetRiseDb": 9.0,
+      "onsetMinDb": -60.0,
+      "onsetMinGapHops": 10
+    }
+  }
+}

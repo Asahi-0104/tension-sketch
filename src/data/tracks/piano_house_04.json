@@ -1,0 +1,77 @@
+{
+  "id": "piano_house_04",
+  "name": "piano_house_04",
+  "bars": 16,
+  "bpm": 120,
+  "key": {
+    "tonic": "C",
+    "mode": "major"
+  },
+  "chords": ["C", "Am", "Dm", "F"],
+  "durationSec": 32.0,
+  "layers": [
+    {
+      "id": "hihats",
+      "name": "Hi-hats",
+      "values": [15, 15, 17, 17, 19, 19, 21, 21, 23, 23, 25, 28, 28, 28, 28, 28]
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "values": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "values": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+    },
+    {
+      "id": "chords",
+      "name": "Chords",
+      "values": [5, 6, 8, 8, 8, 11, 11, 11, 13, 14, 14, 18, 18, 18, 18, 18]
+    }
+  ],
+  "moves": [
+    {
+      "id": "chord",
+      "layer": "chords",
+      "bars": [16, 16],
+      "after": [5, 6, 8, 8, 8, 11, 11, 11, 13, 14, 14, 18, 18, 18, 18, 24],
+      "from": "F",
+      "to": "G"
+    },
+    {
+      "id": "bass",
+      "layer": "bass",
+      "bars": [13, 16],
+      "after": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 14, 16, 18, 20],
+      "note": "G"
+    },
+    {
+      "id": "sweep",
+      "layer": "fx",
+      "bars": [13, 16],
+      "after": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 5, 7]
+    }
+  ],
+  "generated": {
+    "by": "tools/audio/tension.py",
+    "constants": {
+      "loudnessFloorDb": -38.0,
+      "loudnessCeilingDb": -6.0,
+      "brightnessLowHz": 200.0,
+      "brightnessHighHz": 12800.0,
+      "fullBarOnsets": 16,
+      "weightLoudness": 0.4,
+      "weightBrightness": 0.17,
+      "weightDensity": 0.43,
+      "scale": 53.0,
+      "silenceDb": -80.0,
+      "onsetWindowSamples": 2048,
+      "onsetHopSamples": 256,
+      "onsetRiseDb": 9.0,
+      "onsetMinDb": -60.0,
+      "onsetMinGapHops": 10
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "deep_groove_02",
+  "name": "deep_groove_02",
+  "bars": 16,
+  "bpm": 126,
+  "key": {
+    "tonic": "F",
+    "mode": "minor"
+  },
+  "chords": ["Fm", "Db", "Ab", "Eb"],
+  "durationSec": 30.48,
+  "layers": [
+    {
+      "id": "hihats",
+      "name": "Hi-hats",
+      "values": [21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21]
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "values": [4, 7, 9, 12, 14, 16, 18, 22, 22, 22, 22, 22, 22, 22, 22, 22]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "values": [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+    },
+    {
+      "id": "chords",
+      "name": "Chords",
+      "values": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+    }
+  ],
+  "moves": [
+    {
+      "id": "chord",
+      "layer": "chords",
+      "bars": [16, 16],
+      "after": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 17],
+      "from": "Eb",
+      "to": "C"
+    },
+    {
+      "id": "bass",
+      "layer": "bass",
+      "bars": [13, 16],
+      "after": [4, 7, 9, 12, 14, 16, 18, 22, 22, 22, 22, 22, 23, 25, 27, 28],
+      "note": "C"
+    },
+    {
+      "id": "sweep",
+      "layer": "fx",
+      "bars": [13, 16],
+      "after": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 5, 7]
+    }
+  ],
+  "generated": {
+    "by": "tools/audio/tension.py",
+    "constants": {
+      "loudnessFloorDb": -38.0,
+      "loudnessCeilingDb": -6.0,
+      "brightnessLowHz": 200.0,
+      "brightnessHighHz": 12800.0,
+      "fullBarOnsets": 16,
+      "weightLoudness": 0.4,
+      "weightBrightness": 0.17,
+      "weightDensity": 0.43,
+      "scale": 53.0,
+      "silenceDb": -80.0,
+      "onsetWindowSamples": 2048,
+      "onsetHopSamples": 256,
+      "onsetRiseDb": 9.0,
+      "onsetMinDb": -60.0,
+      "onsetMinGapHops": 10
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "warehouse_idea_07",
+  "name": "warehouse_idea_07",
+  "bars": 16,
+  "bpm": 122,
+  "key": {
+    "tonic": "D",
+    "mode": "minor"
+  },
+  "chords": ["Dm", "Bb", "F", "C"],
+  "durationSec": 31.48,
+  "layers": [
+    {
+      "id": "hihats",
+      "name": "Hi-hats",
+      "values": [18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18]
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "values": [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "values": [6, 9, 11, 14, 16, 18, 20, 22, 24, 28, 28, 28, 28, 28, 28, 28]
+    },
+    {
+      "id": "chords",
+      "name": "Chords",
+      "values": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+    }
+  ],
+  "moves": [
+    {
+      "id": "chord",
+      "layer": "chords",
+      "bars": [16, 16],
+      "after": [13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 20],
+      "from": "C",
+      "to": "A"
+    },
+    {
+      "id": "bass",
+      "layer": "bass",
+      "bars": [13, 16],
+      "after": [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 16, 17, 19, 21],
+      "note": "A"
+    },
+    {
+      "id": "sweep",
+      "layer": "fx",
+      "bars": [13, 16],
+      "after": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 5, 7]
+    }
+  ],
+  "generated": {
+    "by": "tools/audio/tension.py",
+    "constants": {
+      "loudnessFloorDb": -38.0,
+      "loudnessCeilingDb": -6.0,
+      "brightnessLowHz": 200.0,
+      "brightnessHighHz": 12800.0,
+      "fullBarOnsets": 16,
+      "weightLoudness": 0.4,
+      "weightBrightness": 0.17,
+      "weightDensity": 0.43,
+      "scale": 53.0,
+      "silenceDb": -80.0,
+      "onsetWindowSamples": 2048,
+      "onsetHopSamples": 256,
+      "onsetRiseDb": 9.0,
+      "onsetMinDb": -60.0,
+      "onsetMinGapHops": 10
+    }
+  }
+}
