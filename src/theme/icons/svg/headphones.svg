@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#F5F5F5"/>
+<g id="Icon/headphones">
+<path id="Vector" d="M4.5 14.5V12C4.5 10.0109 5.29018 8.10322 6.6967 6.6967C8.10322 5.29018 10.0109 4.5 12 4.5C13.9891 4.5 15.8968 5.29018 17.3033 6.6967C18.7098 8.10322 19.5 10.0109 19.5 12V14.5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#27304D"/>
+<path id="Vector_2" d="M4.5 14.5H7.3V20H6C5.60218 20 5.22064 19.842 4.93934 19.5607C4.65804 19.2794 4.5 18.8978 4.5 18.5V14.5Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#27304D"/>
+<path id="Vector_3" d="M19.5 14.5H16.7V20H18C18.3978 20 18.7794 19.842 19.0607 19.5607C19.342 19.2794 19.5 18.8978 19.5 18.5V14.5Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#27304D"/>
+</g>
+</svg>
