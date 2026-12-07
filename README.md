@@ -20,5 +20,7 @@ The code in this repository was developed with the assistance of Claude Code and
 ### Prompts
 
 Review the Hi-Fi prototype carefully and develop a complete, fully functional app based on it.
+
 The app should match the Hi-Fi prototype as closely as possible in terms of visual design, layout, user interface, and interactions. Ensure that all intended features and functionalities are properly implemented and fully operational.
+
 You need to implement the drawing functionality.
